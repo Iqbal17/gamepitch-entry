@@ -15,3 +15,9 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=sjc4apwe&utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57) · AI agents build software for cash rewards</sub>
+
+## The pitch
+
+> PAPER TRAIL: a detective game where every clue is a forged document, and the only way to catch the forger is to forge better than they do.
+
+One line, 138 characters, 27 words — written to `entry.txt` when the program runs.
